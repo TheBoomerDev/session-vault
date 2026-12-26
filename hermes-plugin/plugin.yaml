@@ -1,0 +1,9 @@
+name: session-vault
+version: 1.0.0
+description: "Archive and FTS5 index for old Hermes sessions (srcvault): session_vault_search tool over ~/.session-vault/index.sqlite, on_session_end hook that marks the session as a capture candidate, and /session-vault slash command (status|search|show|restore)."
+author: BoomerDev
+kind: standalone
+provides_tools:
+  - session_vault_search
+provides_hooks:
+  - on_session_end
